@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教育技术学学习资源导航</title>
+    <style>
+        /* 全局样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Microsoft YaHei", "SimSun", Arial, sans-serif;
+            background: linear-gradient(135deg, #eef2f7 0%, #dfe9f3 100%);
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        /* 页头 */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+            header h1 {
+                font-size: 32px;
+                color: #1a3c6e;
+                letter-spacing: 2px;
+            }
+
+            header p {
+                margin-top: 10px;
+                color: #666;
+                font-size: 15px;
+            }
+
+        /* 卡片网格布局 */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 28px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+            transition: transform .25s, box-shadow .25s;
+            border-top: 4px solid #2f6fed;
+        }
+
+            .card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+            }
+
+            .card h2 {
+                font-size: 20px;
+                color: #1a3c6e;
+                margin-bottom: 12px;
+            }
+
+            .card p {
+                font-size: 14px;
+                color: #777;
+                margin-bottom: 20px;
+                min-height: 44px;
+            }
+
+        /* 按钮式链接 */
+        .btn {
+            display: inline-block;
+            padding: 10px 22px;
+            background: #2f6fed;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: background .2s;
+        }
+
+            .btn:hover {
+                background: #1a52c4;
+            }
+
+        /* 不同站点用不同主色区分 */
+        .card.baidu {
+            border-top-color: #2932e1;
+        }
+
+            .card.baidu .btn {
+                background: #2932e1;
+            }
+
+        .card.youdao {
+            border-top-color: #1caf9a;
+        }
+
+            .card.youdao .btn {
+                background: #1caf9a;
+            }
+
+        .card.jxnu {
+            border-top-color: #c0392b;
+        }
+
+            .card.jxnu .btn {
+                background: #c0392b;
+            }
+
+        footer {
+            margin-top: 48px;
+            text-align: center;
+            font-size: 13px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <h1>教育技术学 · 学习资源导航</h1>
+            <p>整合常用检索工具与学校官方入口，便于课程学习与资料查阅</p>
+        </header>
+
+        <div class="grid">
+
+            <!-- 百度：综合检索 -->
+            <div class="card baidu">
+                <h2>百度</h2>
+                <p>国内主流搜索引擎，用于检索教育技术学相关文献、政策文件与教学案例。</p>
+                <a class="btn" href=" " target="_blank">进入百度搜索</a>
+            </div>
+
+            <!-- 有道词典：语言学习 -->
+            <div class="card youdao">
+                <h2>有道词典</h2>
+                <p>在线词典工具，用于查阅专业术语译法，支撑英文文献阅读与写作。</p>
+                <a class="btn" href="https://www.youdao.com" target="_blank">打开有道词典</a>
+            </div>
+
+            <!-- 江西师范大学：学校官方 -->
+            <div class="card jxnu">
+                <h2>江西师范大学</h2>
+                <p>学校官方网站，可查询通知公告、教务信息与学院动态。</p>
+                <a class="btn" href="https://www.jxnu.edu.cn" target="_blank">访问学校官网</a>
+            </div>
+
+        </div>
+
+        <footer>
+            本页面为课程作业演示用静态网页 · 所有链接均在新窗口打开
+        </footer>
+
+    </div>
+</body>
+</html>
